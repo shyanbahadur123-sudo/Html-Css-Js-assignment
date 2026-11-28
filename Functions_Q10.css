@@ -1,0 +1,10 @@
+
+body { font-family: Arial; margin: 20px; }
+input { margin: 5px; padding: 8px; }
+table { border-collapse: collapse; margin-top: 20px; }
+th, td { border: 1px solid black; padding: 8px; }
+
+body { font-family: Arial, sans-serif; margin: 30px; background: #f5f7fb; color: #202938; }
+main { max-width: 850px; margin: auto; background: white; padding: 24px; border-radius: 12px; box-shadow: 0 2px 10px #00000010; }
+button, input, select { padding: 9px 12px; margin: 5px; }
+pre { white-space: pre-wrap; background: #f1f4f8; padding: 14px; border-radius: 8px; }
